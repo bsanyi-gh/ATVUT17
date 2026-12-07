@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="ATVUT17" info="Átvezetési és kiutalási kérelem az adószámlán mutatkozó túlfizetéshez" mainDocumentId="ATVUT17" major="25" minor="0" mukodesiMod="NORMAL" name="ATVUT17" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Átvezetési és kiutalási kérelem az adószámlán mutatkozó túlfizetéshez" webName="Átvezetési és kiutalási kérelem" webOnell="false">
+<WebUIModel csempeMod="MENU" id="ATVUT17" info="Átvezetési és kiutalási kérelem az adószámlán mutatkozó túlfizetéshez" mainDocumentId="ATVUT17" major="26" minor="0" mukodesiMod="NORMAL" name="ATVUT17" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Átvezetési és kiutalási kérelem az adószámlán mutatkozó túlfizetéshez" webName="Átvezetési és kiutalási kérelem" webOnell="false">
     <Form id="ATVUT17" name="ATVUT17" webDefaultLength="4" webInfo="Átvezetési és kiutalási kérelem az adószámlán mutatkozó túlfizetéshez" webName="Átvezetési és kiutalási kérelem">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -10475,7 +10475,6 @@
             <Value>488=Kifizető által kisadózó vállalkozásnak juttatott bevétel utáni adó</Value>
             <Value>521=Illetékek bevételi számla</Value>
             <Value>703=Civil kedvezményezetti SZJA 1% felajánlás</Value>
-            <Value>901=Vámbevételi számla</Value>
             <Value>902=Importtermék általános forgalmi adó</Value>
             <Value>909=Hulladékgazdálkodással kapcsolatosan jogosulatlan támogatás visszafizetése</Value>
             <Value>910=Uniós vámbevételek</Value>
@@ -10499,6 +10498,7 @@
             <Value>957=Közigazgatási bírság</Value>
             <Value>959=Pénzmosás elleni bírság</Value>
             <Value>963=OLAF ellenőrzéssel kapcsolatos közigazgatási bírság</Value>
+            <Value>968=Uniós kezelési díj</Value>
             <Value>999=Vám- és adóbírság, kamat</Value>
         </Matrix>
         <Menu>

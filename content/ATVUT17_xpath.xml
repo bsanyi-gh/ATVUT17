@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<DocumentRules documentId="ATVUT17" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="25.0.0">
+<DocumentRules documentId="ATVUT17" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="26.0.0">
     <Form formId="ATVUT17">
         <Elem name="Field_0A0001G007A" type="FIELD">
             <Rules>
@@ -16591,10 +16591,6 @@
                     <Col>Civil kedvezményezetti SZJA 1% felajánlás</Col>
                 </Row>
                 <Row>
-                    <Col>901</Col>
-                    <Col>Vámbevételi számla</Col>
-                </Row>
-                <Row>
                     <Col>902</Col>
                     <Col>Importtermék általános forgalmi adó</Col>
                 </Row>
@@ -16685,6 +16681,10 @@
                 <Row>
                     <Col>963</Col>
                     <Col>OLAF ellenőrzéssel kapcsolatos közigazgatási bírság</Col>
+                </Row>
+                <Row>
+                    <Col>968</Col>
+                    <Col>Uniós kezelési díj</Col>
                 </Row>
                 <Row>
                     <Col>999</Col>
